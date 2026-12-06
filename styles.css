@@ -925,6 +925,7 @@ ul {
 #cat-ghl:checked ~ .portfolio-header-row label[for="cat-ghl"],
 #cat-wp:checked ~ .portfolio-header-row label[for="cat-wp"],
 #cat-squarespace:checked ~ .portfolio-header-row label[for="cat-squarespace"],
+#cat-wix:checked ~ .portfolio-header-row label[for="cat-wix"],
 #cat-graphic:checked ~ .portfolio-header-row label[for="cat-graphic"] {
   background-color: var(--accent-gold);
   color: var(--bg-secondary);
@@ -934,6 +935,7 @@ ul {
 #cat-ghl:checked ~ .projects-grid .project-card:not([data-category="ghl"]),
 #cat-wp:checked ~ .projects-grid .project-card:not([data-category="wp"]),
 #cat-squarespace:checked ~ .projects-grid .project-card:not([data-category="squarespace"]),
+#cat-wix:checked ~ .projects-grid .project-card:not([data-category="wix"]),
 #cat-graphic:checked ~ .projects-grid .project-card:not([data-category="graphic-design"]) {
   display: none;
 }
