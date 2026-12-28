@@ -925,9 +925,10 @@ ul {
 #cat-ghl:checked ~ .portfolio-header-row label[for="cat-ghl"],
 #cat-wp:checked ~ .portfolio-header-row label[for="cat-wp"],
 #cat-squarespace:checked ~ .portfolio-header-row label[for="cat-squarespace"],
-#cat-wix:checked ~ .portfolio-header-row label[for="cat-wix"],
+/*#cat-wix:checked ~ .portfolio-header-row label[for="cat-wix"],*/
 #cat-figma:checked ~ .portfolio-header-row label[for="cat-figma"],
-#cat-graphic:checked ~ .portfolio-header-row label[for="cat-graphic"] {
+#cat-graphic:checked ~ .portfolio-header-row label[for="cat-graphic"],
+#cat-video:checked ~ .portfolio-header-row label[for="cat-video"] {
   background-color: var(--accent-gold);
   color: var(--bg-secondary);
 }
@@ -936,9 +937,10 @@ ul {
 #cat-ghl:checked ~ .projects-grid .project-card:not([data-category="ghl"]),
 #cat-wp:checked ~ .projects-grid .project-card:not([data-category="wp"]),
 #cat-squarespace:checked ~ .projects-grid .project-card:not([data-category="squarespace"]),
-#cat-wix:checked ~ .projects-grid .project-card:not([data-category="wix"]),
+/* #cat-wix:checked ~ .projects-grid .project-card:not([data-category="wix"]),*/
 #cat-figma:checked ~ .projects-grid .project-card:not([data-category="figma"]),
-#cat-graphic:checked ~ .projects-grid .project-card:not([data-category="graphic-design"]) {
+#cat-graphic:checked ~ .projects-grid .project-card:not([data-category="graphic-design"]),
+#cat-video:checked ~ .projects-grid .project-card:not([data-category="video-editing"]) {
   display: none;
 }
 
